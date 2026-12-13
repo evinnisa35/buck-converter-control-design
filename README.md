@@ -86,6 +86,8 @@ The following legacy export shows the initial rise to 6 V and the later 7 V comm
 
 ![Pole placement with reference feedforward](figure/vout_Nr_R8.png)
 
+![Integral controller output response, R equals 8](figure/vout_integral_R8.png)
+
 ![LQR output response, R equals 30](figure/Vout_LQR_R30.png)
 
 ![LQR duty ratio, R equals 30](figure/duty_LQR_R30.png)
