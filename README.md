@@ -1,5 +1,7 @@
 # Buck Converter Control Design
 
+**Project team:** Evin Nisa Terat and Hilal Zopluoğlu
+
 MATLAB/Simulink control design for a buck converter. The project contains an averaged small-signal design and separate switching-level simulation models for pole placement, integral action, state observation, and LQR.
 
 ## Plant and assumptions
