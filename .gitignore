@@ -1,0 +1,6 @@
+# MATLAB / Simulink generated files
+*.asv
+*.autosave
+*.slxc
+*.m~
+slprj/
